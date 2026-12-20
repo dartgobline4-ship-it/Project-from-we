@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/dartgobline4-ship-it/ue-asset-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/dartgobline4-ship-it/ue-asset-guard/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 
 A lightweight, **zero-dependency** Python CLI tool for **Unreal Engine 5** and **Blender** asset validation, disk bloat analysis, and safe project cleanup.
 
@@ -25,7 +25,7 @@ Game developers, technical artists, and indie teams moving assets between Blende
 
 ## Installation
 
-Requires **Python 3.9+** (no third-party packages required).
+Requires **Python 3.10+** (no third-party packages required).
 
 ```bash
 git clone https://github.com/dartgobline4-ship-it/ue-asset-guard.git
