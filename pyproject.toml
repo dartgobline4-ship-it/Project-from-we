@@ -29,9 +29,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/dartgobline4-ship-it/Project-from-we"
-Repository = "https://github.com/dartgobline4-ship-it/Project-from-we"
-Issues = "https://github.com/dartgobline4-ship-it/Project-from-we/issues"
+Homepage = "https://github.com/dartgobline4-ship-it/ue-asset-guard"
+Repository = "https://github.com/dartgobline4-ship-it/ue-asset-guard"
+Issues = "https://github.com/dartgobline4-ship-it/ue-asset-guard/issues"
 
 [project.scripts]
 ue-asset-guard = "ue_asset_guard.cli:main"
