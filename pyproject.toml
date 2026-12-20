@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ue-asset-guard"
+version = "0.1.0"
+description = "Zero-dependency CLI tool for Unreal Engine 5 and Blender asset validation, bloat analysis, and safe project cleanup."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Ömer Araz" }
+]
+requires-python = ">=3.9"
+keywords = ["unreal-engine", "ue5", "blender", "gamedev", "assets", "cli", "linter"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/dartgobline4-ship-it/Project-from-we"
+Repository = "https://github.com/dartgobline4-ship-it/Project-from-we"
+Issues = "https://github.com/dartgobline4-ship-it/Project-from-we/issues"
+
+[project.scripts]
+ue-asset-guard = "ue_asset_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
